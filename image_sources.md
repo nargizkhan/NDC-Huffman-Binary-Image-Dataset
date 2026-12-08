@@ -9,10 +9,9 @@ lossless compression method for binary images.
 
 | ID | Image Name | Author | Original Source | License |
 |---|---|---|---|---|
-| 01 | Checkered Flag | J_Alves | [Openclipart](https://openclipart.org/detail/62629/checkered-flag) | Public Domain |
-| 02 | Hotel Icon Has Tennis Court | Gerald_G | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13528741219205) | Public Domain |
-| 03 | Wolf Head Howl | Choochus | [ClipSafari](https://www.clipsafari.com/clips/o20807-wolf-head-howl) | CC0 |
-| 04 | Ying Yang | manio1 | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13929117611667) | Public Domain |
+| 01 | Hotel Icon Has Tennis Court | Gerald_G | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13528741219205) | Public Domain |
+| 02 | Wolf Head Howl | Choochus | [ClipSafari](https://www.clipsafari.com/clips/o20807-wolf-head-howl) | CC0 |
+| 03 | Castanets | papapishu | OpenClipart | CC0 / Public Domain | [Source](https://www.clipsafari.com/clips/o22880-castanets) |
 
 ## Image Preprocessing
 
