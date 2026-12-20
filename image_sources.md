@@ -10,8 +10,8 @@ lossless compression method for binary images.
 | ID | Image Name | Original Source | License |
 |---|---|---|---|
 | 01 | Hotel Icon Has Tennis Court | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13528741219205) | Public Domain |
-| 02 | Castanets | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13921859416282) | Public Domain |
-| 03 | Wolf Head Howl | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13957817427832) | Public Domain |
+| 02 | Wolf Head Howl | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13921859416282) | Public Domain |
+| 03 | Castanets | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13957817427832) | Public Domain |
 
 ## Image Preprocessing
 
