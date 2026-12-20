@@ -7,11 +7,12 @@ lossless compression method for binary images.
 
 ## Original Image Sources
 
-| ID | Image Name | Author | Original Source | License |
+| ID | Image Name | Original Source | License |
 |---|---|---|---|---|
-| 01 | Hotel Icon Has Tennis Court | Gerald_G | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13528741219205) | Public Domain |
-| 02 | Wolf Head Howl | Choochus | [PublicDomainFiles]([https://www.publicdomainfiles.com/show_file.php?id=13921859416282]) | CC0 |
-| 03 | Castanets | papapishu | OpenClipart | CC0 / Public Domain | [PublicDomainFiles]([https://www.publicdomainfiles.com/show_file.php?id=13957817427832]) |
+| 01 | Hotel Icon Has Tennis Court | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13528741219205) | Public Domain |
+
+| Castanets | publicdomainfiles.com | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13921859416282) |Public Domain |
+| Wolf Head Howl | publicdomainfiles.com | [PublicDomainFiles](https://www.publicdomainfiles.com/show_file.php?id=13957817427832) |Public Domain |
 
 ## Image Preprocessing
 
